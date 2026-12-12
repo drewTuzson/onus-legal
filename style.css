@@ -2,9 +2,10 @@
   --stone-bg: #d4cdc1;
   --stone-card: #ded8cd;
   --stone-edge: #b4ab9d;
-  --ink: #1e1c19;
+  --ink: #1C1A17;
   --ink-muted: #5a544b;
   --amber: #b37422;
+  --brand-lamp: #F2A55A;
   --lcd-bg: #171512;
   --lcd-text: #f0b254;
 }
@@ -33,12 +34,16 @@ header {
   margin-bottom: 28px;
 }
 .brand {
+  display: inline-flex;
+  align-items: center;
+  line-height: 0;
   text-decoration: none;
   color: var(--ink);
-  font-weight: 700;
-  font-size: 20px;
-  letter-spacing: 0.36em;
-  text-transform: uppercase;
+}
+.brand .mark {
+  display: block;
+  width: 69px;
+  height: 24px;
 }
 nav {
   display: flex;
